@@ -9,5 +9,4 @@ Project learnings –
 
 Screenshot / Demo 
 
-Dashboard look like - ![Alt text]  (https://github.com/Niranjan100x/Power-BI-Project/blob/main/Screenshot%20of%20Power%20BI%20Project.png),
-Example: ![Dashboard Preview].(https://github.com/Niranjan100x/Power-BI-Project/blob/main/Screenshot%20of%20Power%20BI%20Project.png)
+Dashboard look like - (https://github.com/Niranjan100x/Power-BI-Project/blob/main/Screenshot%20of%20Power%20BI%20Project.png),
